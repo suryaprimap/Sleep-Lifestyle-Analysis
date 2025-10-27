@@ -1,0 +1,156 @@
+Person ID,Gender,Age,Occupation,Sleep Duration,Quality of Sleep,Physical Activity Level,Stress Level,BMI Category,Blood Pressure,Heart Rate,Daily Steps,Sleep Disorder,Cluster,Cluster_Label
+4,Male,28,Sales Representative,5.9,4,30,8,Obese,140/90,85,3000,Sleep Apnea,2,Moderate Lifestyle
+5,Male,28,Sales Representative,5.9,4,30,8,Obese,140/90,85,3000,Sleep Apnea,2,Moderate Lifestyle
+6,Male,28,Software Engineer,5.9,4,30,8,Obese,140/90,85,3000,Insomnia,2,Moderate Lifestyle
+7,Male,29,Teacher,6.3,6,40,7,Obese,140/90,82,3500,Insomnia,2,Moderate Lifestyle
+17,Female,29,Nurse,6.5,5,40,7,Normal Weight,132/87,80,4000,Sleep Apnea,2,Moderate Lifestyle
+18,Male,29,Doctor,6.0,6,30,8,Normal,120/80,70,8000,Sleep Apnea,2,Moderate Lifestyle
+19,Female,29,Nurse,6.5,5,40,7,Normal Weight,132/87,80,4000,Insomnia,2,Moderate Lifestyle
+31,Female,30,Nurse,6.4,5,35,7,Normal Weight,130/86,78,4100,Sleep Apnea,2,Moderate Lifestyle
+32,Female,30,Nurse,6.4,5,35,7,Normal Weight,130/86,78,4100,Insomnia,2,Moderate Lifestyle
+50,Male,31,Doctor,7.7,7,75,6,Normal,120/80,70,8000,Sleep Apnea,0,Well-Rested & Active
+68,Male,33,Doctor,6.0,6,30,8,Normal,125/80,72,5000,Insomnia,2,Moderate Lifestyle
+81,Female,34,Scientist,5.8,4,32,8,Overweight,131/86,81,5200,Sleep Apnea,2,Moderate Lifestyle
+82,Female,34,Scientist,5.8,4,32,8,Overweight,131/86,81,5200,Sleep Apnea,2,Moderate Lifestyle
+94,Male,35,Lawyer,7.4,7,60,5,Obese,135/88,84,3300,Sleep Apnea,2,Moderate Lifestyle
+95,Female,36,Accountant,7.2,8,60,4,Normal,115/75,68,7000,Insomnia,0,Well-Rested & Active
+104,Male,36,Teacher,6.6,5,35,7,Overweight,129/84,74,4800,Sleep Apnea,2,Moderate Lifestyle
+105,Female,36,Teacher,7.2,8,60,4,Normal,115/75,68,7000,Sleep Apnea,0,Well-Rested & Active
+106,Male,36,Teacher,6.6,5,35,7,Overweight,129/84,74,4800,Insomnia,2,Moderate Lifestyle
+145,Male,38,Lawyer,7.1,8,60,5,Normal,130/85,68,8000,Sleep Apnea,0,Well-Rested & Active
+146,Female,38,Lawyer,7.4,7,60,5,Obese,135/88,84,3300,Sleep Apnea,2,Moderate Lifestyle
+147,Male,39,Lawyer,7.2,8,60,5,Normal,130/85,68,8000,Insomnia,0,Well-Rested & Active
+148,Male,39,Engineer,6.5,5,40,7,Overweight,132/87,80,4000,Insomnia,2,Moderate Lifestyle
+166,Male,41,Lawyer,7.6,8,90,5,Normal,130/85,70,8000,Insomnia,0,Well-Rested & Active
+178,Male,42,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Insomnia,2,Moderate Lifestyle
+185,Female,42,Teacher,6.8,6,45,7,Overweight,130/85,78,5000,Sleep Apnea,2,Moderate Lifestyle
+186,Female,42,Teacher,6.8,6,45,7,Overweight,130/85,78,5000,Sleep Apnea,2,Moderate Lifestyle
+187,Female,43,Teacher,6.7,7,45,4,Overweight,135/90,65,6000,Insomnia,2,Moderate Lifestyle
+188,Male,43,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia,2,Moderate Lifestyle
+189,Female,43,Teacher,6.7,7,45,4,Overweight,135/90,65,6000,Insomnia,2,Moderate Lifestyle
+190,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Insomnia,2,Moderate Lifestyle
+191,Female,43,Teacher,6.7,7,45,4,Overweight,135/90,65,6000,Insomnia,2,Moderate Lifestyle
+192,Male,43,Salesperson,6.4,6,45,7,Overweight,130/85,72,6000,Insomnia,2,Moderate Lifestyle
+193,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Insomnia,2,Moderate Lifestyle
+194,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Insomnia,2,Moderate Lifestyle
+195,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Insomnia,2,Moderate Lifestyle
+196,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Insomnia,2,Moderate Lifestyle
+197,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Insomnia,2,Moderate Lifestyle
+198,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Insomnia,2,Moderate Lifestyle
+199,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Insomnia,2,Moderate Lifestyle
+200,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Insomnia,2,Moderate Lifestyle
+201,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Insomnia,2,Moderate Lifestyle
+202,Male,43,Engineer,7.8,8,90,5,Normal,130/85,70,8000,Insomnia,0,Well-Rested & Active
+203,Male,43,Engineer,7.8,8,90,5,Normal,130/85,70,8000,Insomnia,0,Well-Rested & Active
+219,Male,43,Engineer,7.8,8,90,5,Normal,130/85,70,8000,Sleep Apnea,0,Well-Rested & Active
+220,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Sleep Apnea,2,Moderate Lifestyle
+221,Female,44,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia,2,Moderate Lifestyle
+222,Male,44,Salesperson,6.4,6,45,7,Overweight,130/85,72,6000,Insomnia,2,Moderate Lifestyle
+223,Male,44,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia,2,Moderate Lifestyle
+224,Male,44,Salesperson,6.4,6,45,7,Overweight,130/85,72,6000,Insomnia,2,Moderate Lifestyle
+225,Female,44,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia,2,Moderate Lifestyle
+226,Male,44,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia,2,Moderate Lifestyle
+227,Female,44,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia,2,Moderate Lifestyle
+228,Male,44,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia,2,Moderate Lifestyle
+229,Female,44,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia,2,Moderate Lifestyle
+230,Male,44,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia,2,Moderate Lifestyle
+231,Female,44,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia,2,Moderate Lifestyle
+232,Male,44,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia,2,Moderate Lifestyle
+233,Female,44,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia,2,Moderate Lifestyle
+234,Male,44,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia,2,Moderate Lifestyle
+235,Female,44,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia,2,Moderate Lifestyle
+236,Male,44,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia,2,Moderate Lifestyle
+237,Male,44,Salesperson,6.4,6,45,7,Overweight,130/85,72,6000,Insomnia,2,Moderate Lifestyle
+238,Female,44,Teacher,6.5,7,45,4,Overweight,135/90,65,6000,Insomnia,2,Moderate Lifestyle
+239,Male,44,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia,2,Moderate Lifestyle
+240,Male,44,Salesperson,6.4,6,45,7,Overweight,130/85,72,6000,Insomnia,2,Moderate Lifestyle
+241,Female,44,Teacher,6.5,7,45,4,Overweight,135/90,65,6000,Insomnia,2,Moderate Lifestyle
+242,Male,44,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia,2,Moderate Lifestyle
+243,Male,44,Salesperson,6.4,6,45,7,Overweight,130/85,72,6000,Insomnia,2,Moderate Lifestyle
+244,Female,44,Teacher,6.5,7,45,4,Overweight,135/90,65,6000,Insomnia,2,Moderate Lifestyle
+245,Male,44,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia,2,Moderate Lifestyle
+246,Female,44,Teacher,6.5,7,45,4,Overweight,135/90,65,6000,Insomnia,2,Moderate Lifestyle
+247,Male,44,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia,2,Moderate Lifestyle
+248,Male,44,Engineer,6.8,7,45,7,Overweight,130/85,78,5000,Insomnia,2,Moderate Lifestyle
+251,Female,45,Teacher,6.8,7,30,6,Overweight,135/90,65,6000,Insomnia,2,Moderate Lifestyle
+252,Female,45,Teacher,6.8,7,30,6,Overweight,135/90,65,6000,Insomnia,2,Moderate Lifestyle
+253,Female,45,Teacher,6.5,7,45,4,Overweight,135/90,65,6000,Insomnia,2,Moderate Lifestyle
+254,Female,45,Teacher,6.5,7,45,4,Overweight,135/90,65,6000,Insomnia,2,Moderate Lifestyle
+255,Female,45,Teacher,6.5,7,45,4,Overweight,135/90,65,6000,Insomnia,2,Moderate Lifestyle
+256,Female,45,Teacher,6.5,7,45,4,Overweight,135/90,65,6000,Insomnia,2,Moderate Lifestyle
+257,Female,45,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia,2,Moderate Lifestyle
+258,Female,45,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia,2,Moderate Lifestyle
+259,Female,45,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia,2,Moderate Lifestyle
+260,Female,45,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia,2,Moderate Lifestyle
+261,Female,45,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia,2,Moderate Lifestyle
+265,Male,48,Doctor,7.3,7,65,5,Obese,142/92,83,3500,Insomnia,2,Moderate Lifestyle
+266,Female,48,Nurse,5.9,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,1,Sleep-Deprived & High Stress
+267,Male,48,Doctor,7.3,7,65,5,Obese,142/92,83,3500,Insomnia,2,Moderate Lifestyle
+269,Female,49,Nurse,6.0,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,1,Sleep-Deprived & High Stress
+270,Female,49,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,1,Sleep-Deprived & High Stress
+271,Female,49,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,1,Sleep-Deprived & High Stress
+272,Female,49,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,1,Sleep-Deprived & High Stress
+273,Female,49,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,1,Sleep-Deprived & High Stress
+274,Female,49,Nurse,6.2,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,1,Sleep-Deprived & High Stress
+275,Female,49,Nurse,6.2,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,1,Sleep-Deprived & High Stress
+276,Female,49,Nurse,6.2,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,1,Sleep-Deprived & High Stress
+277,Male,49,Doctor,8.1,9,85,3,Obese,139/91,86,3700,Sleep Apnea,0,Well-Rested & Active
+278,Male,49,Doctor,8.1,9,85,3,Obese,139/91,86,3700,Sleep Apnea,0,Well-Rested & Active
+279,Female,50,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Insomnia,1,Sleep-Deprived & High Stress
+282,Female,50,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,1,Sleep-Deprived & High Stress
+283,Female,50,Nurse,6.0,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,1,Sleep-Deprived & High Stress
+284,Female,50,Nurse,6.0,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,1,Sleep-Deprived & High Stress
+285,Female,50,Nurse,6.0,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,1,Sleep-Deprived & High Stress
+286,Female,50,Nurse,6.0,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,1,Sleep-Deprived & High Stress
+287,Female,50,Nurse,6.0,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,1,Sleep-Deprived & High Stress
+288,Female,50,Nurse,6.0,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,1,Sleep-Deprived & High Stress
+289,Female,50,Nurse,6.0,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,1,Sleep-Deprived & High Stress
+290,Female,50,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,1,Sleep-Deprived & High Stress
+291,Female,50,Nurse,6.0,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,1,Sleep-Deprived & High Stress
+292,Female,50,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,1,Sleep-Deprived & High Stress
+293,Female,50,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,1,Sleep-Deprived & High Stress
+294,Female,50,Nurse,6.0,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,1,Sleep-Deprived & High Stress
+295,Female,50,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,1,Sleep-Deprived & High Stress
+296,Female,50,Nurse,6.0,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,1,Sleep-Deprived & High Stress
+297,Female,50,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,1,Sleep-Deprived & High Stress
+298,Female,50,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,1,Sleep-Deprived & High Stress
+304,Female,51,Nurse,6.0,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,1,Sleep-Deprived & High Stress
+305,Female,51,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,1,Sleep-Deprived & High Stress
+306,Female,51,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,1,Sleep-Deprived & High Stress
+307,Female,52,Accountant,6.5,7,45,7,Overweight,130/85,72,6000,Insomnia,2,Moderate Lifestyle
+308,Female,52,Accountant,6.5,7,45,7,Overweight,130/85,72,6000,Insomnia,2,Moderate Lifestyle
+309,Female,52,Accountant,6.6,7,45,7,Overweight,130/85,72,6000,Insomnia,2,Moderate Lifestyle
+310,Female,52,Accountant,6.6,7,45,7,Overweight,130/85,72,6000,Insomnia,2,Moderate Lifestyle
+311,Female,52,Accountant,6.6,7,45,7,Overweight,130/85,72,6000,Insomnia,2,Moderate Lifestyle
+312,Female,52,Accountant,6.6,7,45,7,Overweight,130/85,72,6000,Insomnia,2,Moderate Lifestyle
+316,Female,53,Engineer,8.3,9,30,3,Normal,125/80,65,5000,Insomnia,0,Well-Rested & Active
+340,Female,55,Nurse,8.1,9,75,4,Overweight,140/95,72,5000,Sleep Apnea,0,Well-Rested & Active
+341,Female,55,Nurse,8.1,9,75,4,Overweight,140/95,72,5000,Sleep Apnea,0,Well-Rested & Active
+345,Female,57,Nurse,8.2,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,0,Well-Rested & Active
+346,Female,57,Nurse,8.2,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,0,Well-Rested & Active
+347,Female,57,Nurse,8.2,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,0,Well-Rested & Active
+348,Female,57,Nurse,8.2,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,0,Well-Rested & Active
+349,Female,57,Nurse,8.2,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,0,Well-Rested & Active
+350,Female,57,Nurse,8.1,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,0,Well-Rested & Active
+351,Female,57,Nurse,8.1,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,0,Well-Rested & Active
+352,Female,57,Nurse,8.1,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,0,Well-Rested & Active
+353,Female,58,Nurse,8.0,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,0,Well-Rested & Active
+354,Female,58,Nurse,8.0,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,0,Well-Rested & Active
+355,Female,58,Nurse,8.0,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,0,Well-Rested & Active
+356,Female,58,Nurse,8.0,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,0,Well-Rested & Active
+357,Female,58,Nurse,8.0,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,0,Well-Rested & Active
+358,Female,58,Nurse,8.0,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,0,Well-Rested & Active
+361,Female,59,Nurse,8.2,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,0,Well-Rested & Active
+362,Female,59,Nurse,8.2,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,0,Well-Rested & Active
+363,Female,59,Nurse,8.2,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,0,Well-Rested & Active
+364,Female,59,Nurse,8.2,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,0,Well-Rested & Active
+365,Female,59,Nurse,8.0,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,0,Well-Rested & Active
+366,Female,59,Nurse,8.0,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,0,Well-Rested & Active
+367,Female,59,Nurse,8.1,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,0,Well-Rested & Active
+368,Female,59,Nurse,8.0,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,0,Well-Rested & Active
+369,Female,59,Nurse,8.1,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,0,Well-Rested & Active
+370,Female,59,Nurse,8.1,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,0,Well-Rested & Active
+371,Female,59,Nurse,8.0,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,0,Well-Rested & Active
+372,Female,59,Nurse,8.1,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,0,Well-Rested & Active
+373,Female,59,Nurse,8.1,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,0,Well-Rested & Active
+374,Female,59,Nurse,8.1,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,0,Well-Rested & Active
